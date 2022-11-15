@@ -1,6 +1,6 @@
 ## Organizer repository configuration instructions
 
-Here is a quick summary of the instructions for somebody who wants to organize a robotics simulation benchmark. The links in the rest of the setup are relative to the repository where the README is, so to be able to use them you should first [create your own repository](../../generate) from this template and go to its main page to continue reading the instructions.
+Here are instructions for somebody who wants to organize a robotics simulation benchmark. The links in the rest of the setup are relative to the wiki's repository, so to be able to use them you should first [create your own repository](../../generate) from this template and go to its wiki to continue reading the instructions.
 
 You will then need to follow those steps:
 
@@ -10,7 +10,7 @@ You will then need to follow those steps:
    1. Under the General section, tick the "Template repository" box so that the competitors can easily make a copy of the simulation files
 2. You will need to setup a GitHub secret to be able to fetch your competitors' controllers:
    1. [Create a new Personal Access Token](../../../settings/tokens/new). Give it a name to remember what it is for and set its "Expiration" to the end of the tournament. You can always set it to "No expiration" or recreate a token when it expires to allow the automated scripts to continue working. Tick the "repo" scope box, scroll down to the "Generate token" button and click it. Copy the generated code to your clipboard
-   1. Go to the repo's [secrets settings]../settings/secrets/actions/new) to create a new repository secret. Name it "REPO_TOKEN", paste in the Personal Access Token you just created and finally click the "Add secret" button
+   1. Go to the repo's [secrets settings](../settings/secrets/actions/new) to create a new repository secret. Name it "REPO_TOKEN", paste in the Personal Access Token you just created and finally click the "Add secret" button
 3. You will also need to add three custom labels for the automation scripts: "registration", "pending" and "accepted"
    1. Go to the [Generate new labels action](../actions/workflows/generate_labels.yml) page under the Actions tab. Click on "Run workflow" to create automatically the needed labels
 
@@ -52,7 +52,8 @@ Update the [README file](../edit/main/README.md):
     - Language: the programming language of the example controller
     - Commitment: an idea of the time required to complete the benchmark (a few minutes, a couple of hours, a couple of days...)
 12. Replace the two occurrences of "ORGANIZER_NAME" in the "How to participate" section with your GitHub username and one "ORGANIZER_REPOSITORY" with your repository name
-13. Don't forget to commit your changes to save them
+13. Remove the small "Organizer setup" section at the top of the file
+14. Don't forget to commit your changes to save them
 
 You can submit your benchmark to [webots.cloud](https://benchmark.webots.cloud/benchmark) to share it with other people. Then you are on the website on the "Benchmark" tab, click on "Add a new benchmark" and enter the URL to your .wbt world file located in the [worlds folder](./worlds/)
 
